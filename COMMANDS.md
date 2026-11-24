@@ -32,6 +32,19 @@ Use these commands as a starting point. Run `/help` in a server for the current 
 
 Starlight points, charms, coins, and gems have different uses. The [feature guide](FEATURES.md) explains the main boundaries.
 
+## Community
+
+| Command | What it does |
+| --- | --- |
+| `/garden` | The server garden: plant seeds, check your plots, and harvest flowers. |
+| `/minigame raid` | Attack this week's raid boss with the server. |
+| `/quests` | This week's voice quests and rewards. |
+| `/capsule write` | Seal a time capsule; `/capsule list` and `/capsule cancel` manage them. |
+| `/giveaway start` | Host a giveaway; `end`, `reroll`, `edit`, `cancel`, and `list` manage them. |
+| `/family tree` | A picture of your family, or another member's. |
+
+Prefix versions include `!!garden`, `!!raid`, `!!quests`, `!!capsule`, `!!giveaway` (also `!!gw`), and `!!family tree`.
+
 ## Birthdays
 
 | Command | What it does |
@@ -67,7 +80,7 @@ Prefix versions are `!!music` (also `!!lf`, `!!fm`) and `!!game`.
 
 | Command | What it does |
 | --- | --- |
-| `/games` | Dice, choose, ship, trivia, would you rather, higher or lower, word chain, fortune, caption, and achievement. |
+| `/games` | Dice, choose, ship, trivia, would you rather, higher or lower, word chain, hot potato, story chain, the daily rebus, fortune, caption, and achievement. |
 | `/minigame launch` | Open the minigame panel. |
 | `/minigame profile` | View your character sheet and party. |
 | `/anime series query:<title>` | Search for a series; other subcommands cover characters, studios, and people. |

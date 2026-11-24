@@ -2,6 +2,24 @@
 
 This is a short public summary of Melancholy's recent application releases, based on the private project's release notes. Run `/changelogs` in Discord for the full notes. Since 2.15, versions read as v2.15 instead of v2.15.0; patch releases keep their last number.
 
+## 2.21 · A warm welcome
+
+The first time someone uses any Melancholy command, a small welcome card shows Melancholy's terms with a single accept button, and accepting saves the day they joined. The card counts how many people have joined so far. Everyone who already used Melancholy is counted as joined from their earliest record and never sees it. After accepting, a prefix command carries on right away, and a slash command asks to be run once more. The "that command doesn't exist" notice for prefix commands disappears after 5 seconds, so chat that starts with the prefix isn't left with clutter.
+
+## 2.20 · Grow together
+
+`/garden` is a garden the whole server grows by chatting and talking in voice. Members plant up to 2 seeds each, from common flowers and a flower for each season to the rare starbloom, and harvests pay coins and boost everyone's chat coins for a day, up to +20%. `/capsule` seals time capsules that open in a month, six months, or a year, in your DMs or for the whole server. `/minigame raid` is a weekly boss the server fights with minigame attacks and chatter, with shared loot for everyone who lands a hit. `/quests` gives three voice quests each week with coin rewards. `/games` added hot potato, story chain, and a daily emoji rebus with streaks, and `/family tree` draws a family from grandparents to grandchildren.
+
+The global shop added five Melancholy perks that work in every server: sprout pass, bargain card, daily ribbon, xp crown, and Melancholy+ with all four. Global items show an animated rarity tag. Also added: the top gardener profile badge and 63 new pixel icons. Automod got faster and easier to set up, level cards show rank, total xp, and messages in three panels, and long voice times read in full. The Melancholy supporter items left the global shop.
+
+## 2.19.1 · Lighter and steadier
+
+Melancholy uses less memory and handles busy moments with lots of image cards more easily. Fixed minigame energy you just spent sometimes coming back at the next refill.
+
+## 2.19 · Giveaways
+
+`/giveaway` runs giveaways that members enter with one button. Hosts set a prize, a length, up to 20 winners, an optional role or level requirement, and a bonus role with up to 10 entries. Winners are drawn on time even after a restart, and anyone who left or lost the needed role is skipped. Hosts can end early, reroll for 30 days, edit, cancel, and list giveaways. Scheduled actions, timed mutes and bans, and unbanning got faster. Fixed timed bans never lifting on their own.
+
 ## 2.18.3 · This month, clearer usage
 
 XP and voice leaderboards can be sorted by this month. Usage errors show the full command to type, an example where one fits, and what the symbols mean, and command usage reads more clearly across `!!help`.

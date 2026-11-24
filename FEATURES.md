@@ -16,7 +16,15 @@ Starlight adds seasonal divisions and quests. Daily, weekly, and seasonal quest 
 
 ### Economy
 
-Members can claim daily rewards, complete work activities, inspect balances and cooldowns, transfer currency, and use the shop. The shop has server, global, level card, and profile card shelves, with item types such as temporary roles, xp boosters, mystery boxes, and collectibles. Server coins stay with the server; gems are tied to the account. Built-in work can award gems once per activity cooldown across servers. Server staff can add custom occupations and configure recurring income for selected roles.
+Members can claim daily rewards, complete work activities, inspect balances and cooldowns, transfer currency, and use the shop. The shop has server, global, level card, and profile card shelves, with item types such as temporary roles, xp boosters, mystery boxes, and collectibles. Melancholy perks on the global shelf, such as a third garden plot, 10% off server shops, bigger daily rewards, and more xp, are bought once with gems and work in every server. Server coins stay with the server; gems are tied to the account. Built-in work can award gems once per activity cooldown across servers. Server staff can add custom occupations and configure recurring income for selected roles.
+
+### Community activities
+
+`/garden` opens a 12 plot garden the whole server grows with sunlight from chatting and talking in voice. Members plant up to two seeds each (common flowers, a flower for each season, and the rare starbloom), and harvests pay coins and boost everyone's chat coins for a day, up to +20%. `/minigame raid` is a weekly boss the server fights together with minigame attacks and chatter, with gold, minigame xp, and a starbloom seed for everyone who lands a hit. `/quests` gives three voice quests each week with coin rewards and a bonus for finishing all three. `/capsule` seals a message that opens in a month, six months, or a year, in your DMs or for the whole server.
+
+### Giveaways
+
+Members enter giveaways with one button and can check their entries and chance of winning. Hosts choose a prize, length, and up to 20 winners, and can require a role or level and give a bonus role extra entries. Winners are drawn on time even after a restart, and members who left or lost the needed role are skipped. Hosting needs Manage Server or Manage Events.
 
 ### Birthdays
 
@@ -28,11 +36,15 @@ Last.fm integration covers browsing, charts, now playing, personal top charts, a
 
 ### Things to do
 
-Melancholy includes social actions, reputation, family, `/games` (dice, ship, trivia, word chain, and more), and a minigame with characters, training, hunting, inventory, a shop, and gacha. Anime search covers series, characters, studios, and people, with richer details where the connected services provide them.
+Melancholy includes social actions, reputation, family with a pixel family tree, `/games` (dice, ship, trivia, word chain, hot potato, story chain, a daily emoji rebus, and more), and a minigame with characters, training, hunting, inventory, a shop, and gacha. Anime search covers series, characters, studios, and people, with richer details where the connected services provide them.
 
 ### Everyday utilities
 
 `/home` gathers common personal actions and reward readiness in one panel. `/help find` accepts a command name or a short goal such as `earn money`. Members can set AFK status, create reminders, check weather and timezones, browse image, font, quote, and color tools, and use context menu actions on messages or users. Every prefix command has a short alias, and a usage error shows what to type, with an example where one fits.
+
+### First use
+
+The first command anyone runs shows a small welcome card with Melancholy's terms (be kind, play fair, and what data is kept) and one accept button, along with how many people have joined. Accepting records the day they joined Melancholy. People who already used Melancholy before the card existed are counted from their earliest record and never see it.
 
 ### Use it anywhere
 
@@ -46,6 +58,7 @@ Thirteen commands, including `/game`, `/music`, `/anime`, `/weather`, `/avatar`,
 - Role tools create and edit roles, including icons and gradient colors where available.
 - Voice xp can be turned on or off, with its own xp range and cooldown.
 - Birthday announcements and a birthday role can be set per server.
+- Giveaways can be hosted in any channel, with entry requirements, bonus entries, rerolls, and edits.
 - Economy tools include a server shop, custom occupations, and scheduled income for selected roles.
 - Configuration snapshots let authorized staff save, compare, and restore supported settings.
 - Activity views help staff see how active the server and its members are.
