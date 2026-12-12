@@ -42,8 +42,9 @@ Starlight points, charms, coins, and gems have different uses. The [feature guid
 | `/capsule write` | Seal a time capsule; `/capsule list` and `/capsule cancel` manage them. |
 | `/giveaway start` | Host a giveaway; `end`, `reroll`, `edit`, `cancel`, and `list` manage them. |
 | `/family tree` | A picture of your family, or another member's. |
+| `/voice lock` | Control the voice room you're in; other subcommands cover unlock, hide, reveal, mute, unmute, limit, rename, trust, untrust, block, unblock, kick, transfer, claim, info, and panel. |
 
-Prefix versions include `!!garden`, `!!raid`, `!!quests`, `!!capsule`, `!!giveaway` (also `!!gw`), and `!!family tree`.
+Prefix versions include `!!garden`, `!!raid`, `!!quests`, `!!capsule`, `!!giveaway` (also `!!gw`), `!!voice` (also `!!vc` and `!!room`, like `!!vc limit 4`), and `!!family tree`.
 
 ## Birthdays
 
@@ -110,6 +111,7 @@ Staff permissions are required for many of these actions.
 | Command | What it does |
 | --- | --- |
 | `/settings` | Configure enabled server systems. |
+| `/voice setup` | Create a join to create hub and turn voice rooms on. |
 | `/automation list` | View scheduled server actions. |
 | `/protection automod` | Review or configure automatic message protection. |
 | `/warn`, `/mute`, `/ban` | Moderation command groups with member and reason options. |

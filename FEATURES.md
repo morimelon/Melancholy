@@ -22,6 +22,10 @@ Members can claim daily rewards, complete work activities, inspect balances and 
 
 `/garden` opens a 12 plot garden the whole server grows with sunlight from chatting and talking in voice. Members plant up to two seeds each (common flowers, a flower for each season, and the rare starbloom), and harvests pay coins and boost everyone's chat coins for a day, up to +20%. `/minigame raid` is a weekly boss the server fights together with minigame attacks and chatter, with gold, minigame xp, and a starbloom seed for everyone who lands a hit. `/quests` gives three voice quests each week with coin rewards and a bonus for finishing all three. `/capsule` seals a message that opens in a month, six months, or a year, in your DMs or for the whole server.
 
+### Voice rooms
+
+Members join a hub channel to get a voice channel of their own. Melancholy moves them in and posts a pixel banner in the room's chat showing every control, with buttons under it. Owners can lock the room so only trusted members join, hide it, mute everyone but trusted members, change the member limit, rename it, trust or block members, kick people, and transfer the room. Anyone still inside can claim a room after its owner leaves, and empty rooms close on their own. `/voice` runs the same controls from anywhere in the server.
+
 ### Giveaways
 
 Members enter giveaways with one button and can check their entries and chance of winning. Hosts choose a prize, length, and up to 20 winners, and can require a role or level and give a bonus role extra entries. Winners are drawn on time even after a restart, and members who left or lost the needed role are skipped. Hosting needs Manage Server or Manage Events.
@@ -62,6 +66,7 @@ Fifteen commands, including `/game`, `/music`, `/anime`, `/vndb`, `/weather`, `/
 - Role tools create and edit roles, including icons and gradient colors where available.
 - Voice xp can be turned on or off, with its own xp range and cooldown.
 - Birthday announcements and a birthday role can be set per server.
+- Voice rooms can be set up with `/voice setup`, with hub channels, a room category, a name template, a starting member limit, and the control banner set in `/settings` or on the dashboard. Staff with Manage Channels can control any room.
 - Giveaways can be hosted in any channel, with entry requirements, bonus entries, rerolls, and edits.
 - Economy tools include a server shop, custom occupations, and scheduled income for selected roles.
 - Configuration snapshots let authorized staff save, compare, and restore supported settings.
