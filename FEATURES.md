@@ -70,6 +70,7 @@ Fifteen commands, including `/game`, `/music`, `/anime`, `/vndb`, `/weather`, `/
 - Giveaways can be hosted in any channel, with entry requirements, bonus entries, rerolls, and edits.
 - Economy tools include a server shop, custom occupations, and scheduled income for selected roles.
 - Configuration snapshots let authorized staff save, compare, and restore supported settings.
+- The website dashboard turns systems on and off from a grid of cards and edits every setting, with an emoji picker for the currency that includes the server's own emojis.
 - Activity views help staff see how active the server and its members are.
 
 ## Personal data controls
