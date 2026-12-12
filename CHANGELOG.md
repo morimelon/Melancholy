@@ -2,6 +2,18 @@
 
 This is a short public summary of Melancholy's recent application releases, based on the private project's release notes. Run `/changelogs` in Discord for the full notes. Since 2.15, versions read as v2.15 instead of v2.15.0; patch releases keep their last number.
 
+## 2.23 · Visual novels
+
+`/vndb` (also `!!vndb`, `!!vn`) looks up visual novels from VNDB, with ratings, votes, play time, release dates, developers, languages, platforms and tags, and details and characters tabs with screenshots, related titles and aliases. Characters, developers and staff can be looked up too, from writers and artists to voice actors and the characters they voiced, and every screen has a menu to jump to related titles, characters or credits with a back button. Searches suggest matches as you type. `/vndb user` shows anyone's VNDB list, `/vndb link` connects your own, `/vndb top` lists the highest rated titles by language and length, and `/vndb random` and `/vndb quote` pick a title or a quote. Adult covers, screenshots and tags only show in age-restricted channels, and spoilers stay hidden.
+
+## 2.22 · Spotify, Deezer and Wikipedia
+
+Music searches for songs, artists and albums include Spotify results, marked with the Spotify logo, with ListenBrainz listeners and listens. A Deezer top worldwide chart for songs, artists and albums is a pick in the chart menu, and browsing albums without a search opens it. Artist and album details show a short Wikipedia bio, Deezer fan and album counts and similar artists, and fill in missing photos, artwork, release dates, durations, track lists and genres from Spotify, Deezer and Wikipedia. The Spotify button opens the exact song, artist or album when Spotify has it.
+
+## 2.21.1 · Music is back
+
+The music commands run on ListenBrainz, with the same browsing, charts, now playing, profiles, who knows and leaderboards. Link your ListenBrainz account with `/music link` to show up in listener rankings again. Music search puts the best known match first. New `/bots` (also `!!bots`) shows every bot in the server with its status and uptime. Emote, sticker and soundboard lists have their own header icons and show how many slots your boost level allows, uploads say exactly what went wrong, GIF stickers can be uploaded, and valid stickers no longer sometimes fail to upload.
+
 ## 2.21 · A warm welcome
 
 The first time someone uses any Melancholy command, a small welcome card shows Melancholy's terms with a single accept button, and accepting saves the day they joined. The card counts how many people have joined so far. Everyone who already used Melancholy is counted as joined from their earliest record and never sees it. After accepting, a prefix command carries on right away, and a slash command asks to be run once more. The "that command doesn't exist" notice for prefix commands disappears after 5 seconds, so chat that starts with the prefix isn't left with clutter.

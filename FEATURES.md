@@ -32,15 +32,19 @@ Each member keeps one birthday across every server, celebrated from midnight in 
 
 ### Music and game stats
 
-Last.fm integration covers browsing, charts, now playing, personal top charts, a music profile, and server rankings such as who knows and the music leaderboard. `/music global` ranks linked accounts across every server by their plays of an artist, and `/music privacy` chooses whether your name shows there. Game stats cover osu!, Chess.com, Lichess, Dota 2, and PUBG, with account linking so player lookups work without typing a name.
+Music runs on ListenBrainz and covers browsing, charts, now playing, personal top charts, a music profile, and server rankings such as who knows and the music leaderboard. Searches for songs, artists, and albums mix in Spotify results, and a chart menu switches to Deezer's top worldwide songs, artists, and albums. Artist and album details add a short Wikipedia bio, Deezer fan counts, similar artists, and artwork, release dates, and track lists from Spotify when other sources have none. Music moved from Last.fm to ListenBrainz in 2.21.1, so members link their ListenBrainz account again; ListenBrainz can import Last.fm history. `/music global` ranks linked accounts across every server by their plays of an artist, and `/music privacy` chooses whether your name shows there. Game stats cover osu!, Chess.com, Lichess, Dota 2, and PUBG, with account linking so player lookups work without typing a name.
 
 ### Things to do
 
 Melancholy includes social actions, reputation, family with a pixel family tree, `/games` (dice, ship, trivia, word chain, hot potato, story chain, a daily emoji rebus, and more), and a minigame with characters, training, hunting, inventory, a shop, and gacha. Anime search covers series, characters, studios, and people, with richer details where the connected services provide them.
 
+### Visual novels
+
+`/vndb` looks up visual novels, characters, developers, and staff from VNDB, with ratings, votes, play time, release dates, languages, platforms, spoiler-free tags, screenshots, and related titles. Every screen links on to related titles, characters, or credits. Members can link a VNDB account to show their list, browse the highest rated titles by language and length, roll a random title, or share a quote. Adult covers, screenshots, and tags only show in age-restricted channels.
+
 ### Everyday utilities
 
-`/home` gathers common personal actions and reward readiness in one panel. `/help find` accepts a command name or a short goal such as `earn money`. Members can set AFK status, create reminders, check weather and timezones, browse image, font, quote, and color tools, and use context menu actions on messages or users. Every prefix command has a short alias, and a usage error shows what to type, with an example where one fits.
+`/home` gathers common personal actions and reward readiness in one panel. `/help find` accepts a command name or a short goal such as `earn money`. Members can set AFK status, create reminders, see every bot in the server with `/bots`, check weather and timezones, browse image, font, quote, and color tools, and use context menu actions on messages or users. Every prefix command has a short alias, and a usage error shows what to type, with an example where one fits.
 
 ### First use
 
@@ -48,7 +52,7 @@ The first command anyone runs shows a small welcome card with Melancholy's terms
 
 ### Use it anywhere
 
-Thirteen commands, including `/game`, `/music`, `/anime`, `/weather`, `/avatar`, and `/birthday`, work through a user install in DMs, group chats, and servers Melancholy isn't in. Melancholy's pixel icons are its own application emojis, so they appear even where external emojis are disabled.
+Fifteen commands, including `/game`, `/music`, `/anime`, `/vndb`, `/weather`, `/avatar`, and `/birthday`, work through a user install in DMs, group chats, and servers Melancholy isn't in. Melancholy's pixel icons are its own application emojis, so they appear even where external emojis are disabled.
 
 ## For server staff
 

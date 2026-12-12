@@ -4,9 +4,9 @@
 
 # Melancholy
 
-Profiles, rewards, games, music, birthdays, and tools for Discord communities.
+Profiles, rewards, games, music, visual novels, birthdays, and tools for Discord communities.
 
-![Version](https://img.shields.io/badge/version-2.21.0-F092B4?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.23.0-F092B4?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Discord-BBA0ED?style=flat-square)
 ![User installs](https://img.shields.io/badge/user%20installs-supported-A9D678?style=flat-square)
 ![Status](https://img.shields.io/badge/repository-project%20display-8FDDE7?style=flat-square)
@@ -15,7 +15,7 @@ Profiles, rewards, games, music, birthdays, and tools for Discord communities.
 
 </div>
 
-Melancholy brings profiles, message and voice leveling, rewards, games, a server garden, giveaways, music stats, and birthdays into Discord. Members can find what they need through `/home` and `/help`. Server staff can configure moderation, logging, automation, roles, and other community tools.
+Melancholy brings profiles, message and voice leveling, rewards, games, a server garden, giveaways, music stats, anime and visual novel lookups, and birthdays into Discord. Members can find what they need through `/home` and `/help`. Server staff can configure moderation, logging, automation, roles, and other community tools.
 
 This repository is Melancholy's public project display. It contains documentation, Melancholy's Discord banner, and one small source excerpt. The bot's application source, compiled files, credentials, and deployment configuration are private. There is no local installation package here.
 
@@ -31,15 +31,15 @@ This repository is Melancholy's public project display. It contains documentatio
 | Grow together | Tend a garden the whole server grows by chatting and talking in voice, fight a weekly raid boss, take on weekly voice quests, and seal time capsules for later. |
 | Join giveaways | Enter with one button, see your chance of winning, and get picked even if Melancholy restarted. |
 | Celebrate birthdays | Save one birthday for every server, leave sealed wishes, and open them on the day for a gem gift. |
-| Track music and games | Browse Last.fm, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, and PUBG stats. |
-| Have fun | Play `/games` (including hot potato, story chain, and a daily rebus), the minigame, social actions, family trees, and anime discovery. |
+| Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, and PUBG stats. |
+| Have fun | Play `/games` (including hot potato, story chain, and a daily rebus), the minigame, social actions, family trees, anime discovery, and visual novels from VNDB. |
 | Stay organized | Use reminders, AFK status, weather, timezones, and personal data controls. |
 
 Melancholy supports slash commands, prefix commands using `!!`, and context menu actions. Every prefix command has a short alias, like `!!lb` for `!!leaderboard`, and a usage error shows what to type, with an example where one fits. Some commands depend on server settings or Discord permissions. [Browse the command guide](COMMANDS.md) for starting points.
 
 ## Use it anywhere
 
-Add Melancholy to your own account with **Add App → Add to my apps** to use `/game`, `/music`, `/anime`, `/weather`, `/image`, `/quote`, `/color`, `/font`, `/8ball`, `/ping`, `/changelogs`, `/avatar`, and `/birthday` in DMs, group chats, and servers Melancholy isn't in. Its icons are the bot's own application emojis, so they show up even where external emojis are turned off.
+Add Melancholy to your own account with **Add App → Add to my apps** to use `/game`, `/music`, `/anime`, `/vndb`, `/weather`, `/image`, `/quote`, `/color`, `/font`, `/8ball`, `/ping`, `/changelogs`, `/avatar`, `/user`, and `/birthday` in DMs, group chats, and servers Melancholy isn't in. Its icons are the bot's own application emojis, so they show up even where external emojis are turned off.
 
 ## What server staff can do
 
@@ -62,6 +62,6 @@ Run giveaways and configure welcome and verification flows, moderation and detai
 
 ## Project notes
 
-The current documented version is **v2.21.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
+The current documented version is **v2.23.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
 
 The source is private. [Notice](NOTICE.md) explains the scope of this repository. [Publishing notes](PUBLISHING.md) explain how to update these files without including the private project.

@@ -62,19 +62,20 @@ The prefix version is `!!birthday`, also `!!bday`.
 
 | Command | What it does |
 | --- | --- |
-| `/music link user:<last.fm name>` | Connect your Last.fm account. |
+| `/music link user:<listenbrainz name>` | Connect your ListenBrainz account. |
+| `/music browse` | Search songs, artists, and albums with Spotify results, or open the ListenBrainz and Deezer charts. |
 | `/music nowplaying` | The song you're playing now. |
 | `/music top` | Your top artists, songs, or albums for a period. |
 | `/music whoknows` | Who in the server plays an artist, song, or album most. |
-| `/music leaderboard` | Linked members ranked by scrobbles. |
+| `/music leaderboard` | Linked members ranked by listens. |
 | `/music global` | Linked accounts in every server ranked by their plays of an artist. |
-| `/music privacy` | Choose whether global rankings show your Last.fm name. |
+| `/music privacy` | Choose whether global rankings show your ListenBrainz name. |
 | `/game osu player` | osu! profiles; other subcommands cover recent, best, beatmaps, and rankings. |
 | `/game chess`, `/game lichess` | Ratings, recent games, and leaderboards. |
 | `/game dota2`, `/game pubg` | Player stats, matches, and scoreboards. |
 | `/game account link` | Link one account per game. |
 
-Prefix versions are `!!music` (also `!!lf`, `!!fm`) and `!!game`.
+Prefix versions are `!!music` (also `!!fm`, `!!lf`, `!!listenbrainz`) and `!!game`.
 
 ## Discovery and play
 
@@ -84,6 +85,7 @@ Prefix versions are `!!music` (also `!!lf`, `!!fm`) and `!!game`.
 | `/minigame launch` | Open the minigame panel. |
 | `/minigame profile` | View your character sheet and party. |
 | `/anime series query:<title>` | Search for a series; other subcommands cover characters, studios, and people. |
+| `/vndb novel query:<title>` | Look up a visual novel; other subcommands cover characters, producers, staff, VNDB lists, top titles, random picks, and quotes. |
 | `/action send` | Send a social action; `/action stats` shows totals. |
 | `/image` | Find an image using the available filters. |
 
@@ -96,6 +98,7 @@ Prefix versions are `!!music` (also `!!lf`, `!!fm`) and `!!game`.
 | `/weather city:<city>` | Current weather and forecast for a city. |
 | `/utility timezone set` | Save your timezone, also used for birthdays. |
 | `/avatar` | Server avatar, profile avatar, and banner. |
+| `/bots` | Every bot in the server with its status and uptime. |
 | `/data privacy` | See a summary of stored personal server data. |
 | `/data export` | Download personal server data as JSON. |
 | `/data delete confirm:DELETE` | Remove eligible personal server data after confirmation. |
