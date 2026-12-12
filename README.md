@@ -4,9 +4,9 @@
 
 # Melancholy
 
-Profiles, rewards, games, music, visual novels, birthdays, and tools for Discord communities.
+Profiles, rewards, games, music, visual novels, voice rooms, birthdays, and tools for Discord communities.
 
-![Version](https://img.shields.io/badge/version-2.23.0-F092B4?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.24.0-F092B4?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Discord-BBA0ED?style=flat-square)
 ![User installs](https://img.shields.io/badge/user%20installs-supported-A9D678?style=flat-square)
 ![Status](https://img.shields.io/badge/repository-project%20display-8FDDE7?style=flat-square)
@@ -15,7 +15,7 @@ Profiles, rewards, games, music, visual novels, birthdays, and tools for Discord
 
 </div>
 
-Melancholy brings profiles, message and voice leveling, rewards, games, a server garden, giveaways, music stats, anime and visual novel lookups, and birthdays into Discord. Members can find what they need through `/home` and `/help`. Server staff can configure moderation, logging, automation, roles, and other community tools.
+Melancholy brings profiles, message and voice leveling, rewards, games, a server garden, giveaways, voice rooms, music stats, anime and visual novel lookups, and birthdays into Discord. Members can find what they need through `/home` and `/help`. Server staff can configure moderation, logging, automation, roles, and other community tools.
 
 This repository is Melancholy's public project display. It contains documentation, Melancholy's Discord banner, and one small source excerpt. The bot's application source, compiled files, credentials, and deployment configuration are private. There is no local installation package here.
 
@@ -29,6 +29,7 @@ This repository is Melancholy's public project display. It contains documentatio
 | Earn and spend | Claim daily rewards, work, browse the shop shelves, use items, and check balances or cooldowns. |
 | Follow a season | Complete daily, weekly, and seasonal Starlight quests and view ranks. |
 | Grow together | Tend a garden the whole server grows by chatting and talking in voice, fight a weekly raid boss, take on weekly voice quests, and seal time capsules for later. |
+| Run a voice room | Join a hub to get a voice channel of your own, then lock, hide, mute, resize, rename, trust, block, kick, or hand it over from the control banner Melancholy posts in it, or with `/voice`. |
 | Join giveaways | Enter with one button, see your chance of winning, and get picked even if Melancholy restarted. |
 | Celebrate birthdays | Save one birthday for every server, leave sealed wishes, and open them on the day for a gem gift. |
 | Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, and PUBG stats. |
@@ -43,7 +44,7 @@ Add Melancholy to your own account with **Add App → Add to my apps** to use `/
 
 ## What server staff can do
 
-Run giveaways and configure welcome and verification flows, moderation and detailed audit logs, automated protections, role tools, voice xp, birthday announcements and roles, custom occupations, and recurring role income. Melancholy also has server configuration snapshots and activity views. [Read the feature guide](FEATURES.md) for the fuller picture.
+Run giveaways, set up join to create voice rooms with `/voice setup`, and configure welcome and verification flows, moderation and detailed audit logs, automated protections, role tools, voice xp, birthday announcements and roles, custom occupations, and recurring role income. Melancholy also has server configuration snapshots and activity views. [Read the feature guide](FEATURES.md) for the fuller picture.
 
 ## A few details that matter
 
@@ -51,6 +52,7 @@ Run giveaways and configure welcome and verification flows, moderation and detai
 - Melancholy perks from the global shop are bought once with gems and work in every server.
 - Starlight is seasonal progress. Its quests, divisions, and leaderboards are separate from spendable currency.
 - Voice xp needs someone else in the channel. Deafened members, the AFK channel, and ignored leveling channels earn nothing.
+- Voice rooms are optional and count toward the five systems a server can run at once. A room closes once everyone leaves, and anyone still inside can claim it after its owner goes.
 - Birthdays are kept once per account and start at midnight in each member's own timezone.
 - `/data privacy`, `/data export`, and `/data delete` provide personal server data controls. Deletion covers eligible data, as explained in the command itself.
 - The first command anyone runs shows a short welcome card with Melancholy's terms and one accept button. Accepting records the day they joined; people who already used Melancholy are counted from their earliest record.
@@ -62,6 +64,6 @@ Run giveaways and configure welcome and verification flows, moderation and detai
 
 ## Project notes
 
-The current documented version is **v2.23.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
+The current documented version is **v2.24.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
 
 The source is private. [Notice](NOTICE.md) explains the scope of this repository. [Publishing notes](PUBLISHING.md) explain how to update these files without including the private project.
