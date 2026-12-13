@@ -76,6 +76,7 @@ The prefix version is `!!birthday`, also `!!bday`.
 | `/game dota2`, `/game pubg` | Player stats, matches, and scoreboards. |
 | `/game steam` | Coming soon: Steam profiles, libraries, recent games, and achievements. |
 | `/game genshin`, `/game starrail` | Genshin Impact and Honkai: Star Rail profiles and character builds by UID. |
+| `/game zzz`, `/game endfield` | Zenless Zone Zero and Arknights: Endfield profiles and builds by UID. |
 | `/game tetrio` | TETR.IO profiles, TETRA LEAGUE, records, and leaderboards. |
 | `/game account link` | Link one account per game. |
 
