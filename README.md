@@ -6,7 +6,7 @@
 
 Profiles, rewards, games, music, visual novels, voice rooms, birthdays, and tools for Discord communities.
 
-![Version](https://img.shields.io/badge/version-2.24.0-F092B4?style=flat-square)
+![Version](https://img.shields.io/badge/version-2.25.0-F092B4?style=flat-square)
 ![Platform](https://img.shields.io/badge/platform-Discord-BBA0ED?style=flat-square)
 ![User installs](https://img.shields.io/badge/user%20installs-supported-A9D678?style=flat-square)
 ![Status](https://img.shields.io/badge/repository-project%20display-8FDDE7?style=flat-square)
@@ -32,7 +32,7 @@ This repository is Melancholy's public project display. It contains documentatio
 | Run a voice room | Join a hub to get a voice channel of your own, then lock, hide, mute, resize, rename, trust, block, kick, or hand it over from the control banner Melancholy posts in it, or with `/voice`. |
 | Join giveaways | Enter with one button, see your chance of winning, and get picked even if Melancholy restarted. |
 | Celebrate birthdays | Save one birthday for every server, leave sealed wishes, and open them on the day for a gem gift. |
-| Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, and PUBG stats. |
+| Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, PUBG, Steam, Genshin Impact, Honkai: Star Rail, and TETR.IO stats, with osu!skills-style skill ratings. |
 | Have fun | Play `/games` (including hot potato, story chain, and a daily rebus), the minigame, social actions, family trees, anime discovery, and visual novels from VNDB. |
 | Stay organized | Use reminders, AFK status, weather, timezones, and personal data controls. |
 
@@ -64,6 +64,6 @@ Run giveaways, set up join to create voice rooms with `/voice setup`, and config
 
 ## Project notes
 
-The current documented version is **v2.24.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
+The current documented version is **v2.25.0**, matching the private application's version at the time this display was prepared. [Recent changes](CHANGELOG.md) summarize the public release history. For help or feedback, use the [support server](https://discord.gg/elegy) and see [support options](SUPPORT.md).
 
 The source is private. [Notice](NOTICE.md) explains the scope of this repository. [Publishing notes](PUBLISHING.md) explain how to update these files without including the private project.
