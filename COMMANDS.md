@@ -74,7 +74,7 @@ The prefix version is `!!birthday`, also `!!bday`.
 | `/game osu player` | osu! profiles; other subcommands cover recent, best, skills, beatmaps, and rankings. |
 | `/game chess`, `/game lichess` | Ratings, recent games, and leaderboards. |
 | `/game dota2`, `/game pubg` | Player stats, matches, and scoreboards. |
-| `/game steam` | Steam profiles, libraries, recent games, and achievements. |
+| `/game steam` | Coming soon: Steam profiles, libraries, recent games, and achievements. |
 | `/game genshin`, `/game starrail` | Genshin Impact and Honkai: Star Rail profiles and character builds by UID. |
 | `/game tetrio` | TETR.IO profiles, TETRA LEAGUE, records, and leaderboards. |
 | `/game account link` | Link one account per game. |

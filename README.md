@@ -32,7 +32,7 @@ This repository is Melancholy's public project display. It contains documentatio
 | Run a voice room | Join a hub to get a voice channel of your own, then lock, hide, mute, resize, rename, trust, block, kick, or hand it over from the control banner Melancholy posts in it, or with `/voice`. |
 | Join giveaways | Enter with one button, see your chance of winning, and get picked even if Melancholy restarted. |
 | Celebrate birthdays | Save one birthday for every server, leave sealed wishes, and open them on the day for a gem gift. |
-| Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, PUBG, Steam, Genshin Impact, Honkai: Star Rail, and TETR.IO stats, with osu!skills-style skill ratings. |
+| Track music and games | Search music with ListenBrainz, Spotify, and Deezer, show what you're playing, rank linked accounts by an artist's plays, and look up osu!, Chess.com, Lichess, Dota 2, PUBG, Genshin Impact, Honkai: Star Rail, and TETR.IO stats (Steam coming soon), with osu!skills-style skill ratings. |
 | Have fun | Play `/games` (including hot potato, story chain, and a daily rebus), the minigame, social actions, family trees, anime discovery, and visual novels from VNDB. |
 | Stay organized | Use reminders, AFK status, weather, timezones, and personal data controls. |
 
